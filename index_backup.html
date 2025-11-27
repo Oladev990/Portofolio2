@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Olatoundji Attaligbo - Architecte Web × IA. Développeur Fullstack et Expert en Intelligence Artificielle au Bénin. Création de sites web modernes, chatbots intelligents et formation IA.">
+    <meta name="keywords"
+        content="développeur fullstack bénin, expert IA, chatbot, prompt engineering, formation IA, site web moderne">
+    <meta name="author" content="Olatoundji Attaligbo">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Olatoundji Attaligbo | Architecte Web de l'ère IA">
+    <meta property="og:description"
+        content="Développeur Fullstack × Expert IA. Je transforme vos idées en sites web intelligents et chatbots qui convertissent 24/7.">
+    <meta property="og:type" content="website">
+
+    <title>Olatoundji Attaligbo | Architecte Web × IA | Développeur Fullstack Bénin</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">OLA.AI</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about" class="nav-link">À propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link cta-nav">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge fade-in">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Basé au Bénin • Clients Internationaux</span>
+                </div>
+                <h1 class="hero-title fade-in-up">
+                    Je transforme vos idées en<br>
+                    <span class="typing-container">
+                        <span class="typing-effect" id="typingEffect"></span>
+                        <span class="cursor">|</span>
+                    </span>
+                    <br>grâce au Code et à l'IA
+                </h1>
+                <p class="hero-subtitle fade-in-up delay-1">
+                    <strong>Développeur Fullstack × Expert IA × Community Manager</strong> | J'aide les entrepreneurs et
+                    entreprises
+                    à automatiser leur croissance avec des solutions web modernes et des chatbots
+                    qui convertissent 24/7.
+                </p>
+                <div class="hero-cta fade-in-up delay-2">
+                    <a href="https://wa.me/22961343442?text=Bonjour%20Olatoundji%2C%20je%20viens%20de%20votre%20site%20portfolio%20et%20je%20souhaite%20discuter%20d%27un%20projet."
+                        class="btn btn-primary btn-large" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Discutons de votre projet
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-large">
+                        <i class="fas fa-arrow-down"></i>
+                        Découvrir mes services
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="container">
+            <p class="trust-title">Technologies maîtrisées</p>
+            <div class="tech-logos">
+                <div class="tech-logo">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fab fa-react"></i>
+                    <span>React</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fab fa-node"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fas fa-database"></i>
+                    <span>MongoDB</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fas fa-robot"></i>
+                    <span>ChatGPT</span>
+                </div>
+                <div class="tech-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>IA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">
+                Le Code seul ne suffit plus.<br>
+                <span class="gradient-text">Voici pourquoi l'IA change tout.</span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-text reveal-on-scroll delay-1">
+                    <p class="lead">
+                        Pendant des années, j'ai développé des sites web classiques.
+                        <strong>Beaux. Fonctionnels. Mais limités.</strong>
+                    </p>
+                    <p>
+                        Puis l'IA est arrivée. Et tout a changé.
+                    </p>
+                    <p>
+                        Aujourd'hui, je ne code plus seulement des pages statiques.
+                        Je conçois des <strong class="gradient-text">écosystèmes digitaux intelligents</strong> :
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Des sites qui comprennent vos visiteurs</li>
+                        <li><i class="fas fa-check-circle"></i> Des chatbots qui vendent pendant que vous dormez</li>
+                        <li><i class="fas fa-check-circle"></i> Des systèmes qui apprennent et s'améliorent seuls</li>
+                    </ul>
+                    <p class="highlight-box">
+                        Je suis <strong>Olatoundji Attaligbo</strong>, <strong class="gradient-text">Architecte Web de
+                            l'ère IA</strong>.
+                    </p>
+                    <p>
+                        Développeur Fullstack (MERN Stack, HTML/CSS/JS) + Expert en
+                        Intelligence Artificielle (Prompt Engineering, GPT, Automatisation).
+                    </p>
+                    <p>
+                        <strong>Ma mission ?</strong> Démocratiser la puissance du Code + IA pour les
+                        entreprises africaines et francophones qui veulent dominer leur marché.
+                    </p>
+                    <p class="quote">
+                        <i class="fas fa-quote-left"></i>
+                        Le futur du web n'est pas juste responsive.<br>
+                        Il est intelligent. Et je le construis.
+                        <i class="fas fa-quote-right"></i>
+                    </p>
+                </div>
+                <div class="about-stats reveal-on-scroll delay-2">
+                    <div class="stat-card glass-effect">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="stat-number counter" data-target="50">0</h3>
+                        <p>Projets Web réalisés</p>
+                    </div>
+                    <div class="stat-card glass-effect">
+                        <div class="stat-icon"><i class="fas fa-robot"></i></div>
+                        <h3 class="stat-number counter" data-target="15">0</h3>
+                        <p>Chatbots IA déployés</p>
+                    </div>
+                    <div class="stat-card glass-effect">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="stat-number counter" data-target="100">0</h3>
+                        <p>Étudiants formés</p>
+                    </div>
+                    <div class="stat-card glass-effect">
+                        <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3 class="stat-number"><span class="counter" data-target="5">0</span>+</h3>
+                        <p>Années d'expérience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">
+                Mes Services <span class="gradient-text">Premium</span>
+            </h2>
+            <p class="section-subtitle reveal-on-scroll">
+                Des solutions qui transformer votre présence digitale en machine à convertir
+            </p>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-effect reveal-on-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="service-title">Sites Web Intelligents</h3>
+                    <p class="service-intro">
+                        Vous ne voulez pas un site « joli ». Vous voulez un site qui <strong>VEND</strong>.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Design moderne qui inspire confiance (Dark Mode, animations
+                            fluides)</li>
+                        <li><i class="fas fa-check"></i> Optimisé pour la conversion (CTA stratégiques, UX pensée pour
+                            vendre)</li>
+                        <li><i class="fas fa-check"></i> Ultra-rapide (100% responsive, SEO optimisé)</li>
+                        <li><i class="fas fa-check"></i> Intégration IA possible (chatbots, recommandations
+                            intelligentes)</li>
+                    </ul>
+                    <div class="service-result">
+                        <strong>Résultat :</strong> Votre présence en ligne devient un actif qui travaille pour vous
+                        24/7.
+                    </div>
+                    <div class="service-tech">
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">Next.js</span>
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">MongoDB</span>
+                    </div>
+                    <a href="https://wa.me/22961343442?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web%20intelligent."
+                        class="btn btn-outline" target="_blank">
+                        <i class="fas fa-paper-plane"></i>
+                        Demander un devis
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass-effect reveal-on-scroll delay-1 featured">
+                    <div class="featured-badge">🔥 Populaire</div>
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="service-title">Chatbots & Automatisation IA</h3>
+                    <p class="service-intro">
+                        Arrêtez de répondre manuellement aux mêmes questions. <strong>Automatisez. Vendez.
+                            Scalez.</strong>
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Chatbot GPT personnalisé pour votre business</li>
+                        <li><i class="fas fa-check"></i> Intégration WhatsApp / Site web / Facebook Messenger</li>
+                        <li><i class="fas fa-check"></i> Qualification automatique de leads</li>
+                        <li><i class="fas fa-check"></i> Support client 24/7 (même à 3h du matin)</li>
+                        <li><i class="fas fa-check"></i> Automatisation de tâches répétitives</li>
+                    </ul>
+                    <div class="service-result">
+                        <strong>Résultat :</strong> Vous économisez 15h/semaine et doublez votre taux de conversion.
+                    </div>
+                    <div class="service-tech">
+                        <span class="tech-badge">ChatGPT API</span>
+                        <span class="tech-badge">Dialogflow</span>
+                        <span class="tech-badge">Make.com</span>
+                        <span class="tech-badge">Zapier</span>
+                    </div>
+                    <a href="https://wa.me/22961343442?text=Bonjour%2C%20je%20veux%20voir%20une%20d%C3%A9mo%20de%20chatbot%20IA."
+                        class="btn btn-primary" target="_blank">
+                        <i class="fas fa-play-circle"></i>
+                        Voir une démo
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass-effect reveal-on-scroll delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="service-title">Formation IA (Prompt Engineering)</h3>
+                    <p class="service-intro">
+                        L'IA ne remplacera pas les gens. Mais <strong>les gens qui maîtrisent l'IA</strong> remplaceront
+                        ceux qui ne la maîtrisent pas.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Prompt Engineering avancé (ChatGPT, Claude, MidJourney)</li>
+                        <li><i class="fas fa-check"></i> Génération d'images & vidéos IA professionnelles</li>
+                        <li><i class="fas fa-check"></i> Automatisation de workflows métier</li>
+                        <li><i class="fas fa-check"></i> Cas pratiques pour votre industrie</li>
+                    </ul>
+                    <div class="service-result">
+                        <strong>Résultat :</strong> Vous multipliez votre productivité par 10 et devenez indispensable.
+                    </div>
+                    <div class="service-tech">
+                        <span class="tech-badge">Modules vidéo</span>
+                        <span class="tech-badge">Exercices pratiques</span>
+                        <span class="tech-badge">Communauté</span>
+                    </div>
+                    <a href="https://wa.me/22961343442?text=Bonjour%2C%20je%20veux%20acc%C3%A9der%20%C3%A0%20la%20formation%20IA."
+                        class="btn btn-outline" target="_blank">
+                        <i class="fas fa-rocket"></i>
+                        Accéder à la formation
+                    </a>
+                </div>
+
+                <!-- Service 4 : Community Management -->
+                <div class="service-card glass-effect reveal-on-scroll delay-3">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title">Community Management</h3>
+                    <p class="service-intro">
+                        Votre audience ne grandit pas toute seule. <strong>Engagez. Fidélisez. Convertissez.</strong>
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Gestion complète de vos réseaux sociaux</li>
+                        <li><i class="fas fa-check"></i> Création de contenu engageant et viral</li>
+                        <li><i class="fas fa-check"></i> Stratégie de croissance organique</li>
+                        <li><i class="fas fa-check"></i> Interaction et modération de communauté</li>
+                        <li><i class="fas fa-check"></i> Reporting et analytics mensuels</li>
+                    </ul>
+                    <div class="service-result">
+                        <strong>Résultat :</strong> Une communauté engagée qui fait grandir votre business
+                        naturellement.
+                    </div>
+                    <div class="service-tech">
+                        <span class="tech-badge">Facebook</span>
+                        <span class="tech-badge">Instagram</span>
+                        <span class="tech-badge">LinkedIn</span>
+                        <span class="tech-badge">TikTok</span>
+                    </div>
+                    <a href="https://wa.me/22961343442?text=Bonjour%2C%20je%20veux%20discuter%20de%20community%20management."
+                        class="btn btn-outline" target="_blank">
+                        <i class="fas fa-comment-dots"></i>
+                        Parlons stratégie
+                    </a>
+                </div>
+
+                <!-- Service 5 : Publicité Ads -->
+                <div class="service-card glass-effect reveal-on-scroll delay-4">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Publicité Ads (Google, Facebook, Instagram)</h3>
+                    <p class="service-intro">
+                        Le trafic gratuit prend du temps. <strong>Accélérez avec la pub payante ciblée.</strong>
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Campagnes Google Ads (Search, Display, YouTube)</li>
+                        <li><i class="fas fa-check"></i> Facebook & Instagram Ads optimisés pour la conversion</li>
+                        <li><i class="fas fa-check"></i> Ciblage précis de votre audience idéale</li>
+                        <li><i class="fas fa-check"></i> A/B Testing et optimisation continue</li>
+                        <li><i class="fas fa-check"></i> Rapports de ROI transparents</li>
+                    </ul>
+                    <div class="service-result">
+                        <strong>Résultat :</strong> Leads qualifiés et ventes directes avec un ROAS (retour pub)
+                        optimal.
+                    </div>
+                    <div class="service-tech">
+                        <span class="tech-badge">Google Ads</span>
+                        <span class="tech-badge">Meta Ads</span>
+                        <span class="tech-badge">Analytics</span>
+                        <span class="tech-badge">Pixel Tracking</span>
+                    </div>
+                    <a href="https://wa.me/22961343442?text=Bonjour%2C%20je%20veux%20lancer%20des%20campagnes%20publicitaires."
+                        class="btn btn-outline" target="_blank">
+                        <i class="fas fa-bullhorn"></i>
+                        Booster mes ventes
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="expertise" class="expertise-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">
+                Ma Stack <span class="gradient-text">Technique</span>
+            </h2>
+
+            <div class="expertise-grid">
+                <!-- Web Development -->
+                <div class="expertise-category glass-effect reveal-on-scroll">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Développement Web</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5 / CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript (ES6+)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React.js / Next.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js / Express</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MongoDB / MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intelligence Artificielle -->
+                <div class="expertise-category glass-effect reveal-on-scroll delay-1">
+                    <div class="category-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>Intelligence Artificielle</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Prompt Engineering</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">ChatGPT / Claude API</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MidJourney / DALL-E</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Chatbot Development</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="87"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Workflow Automation</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design & Tools -->
+                <div class="expertise-category glass-effect reveal-on-scroll delay-2">
+                    <div class="category-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Design & Outils</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Figma / Adobe XD</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git / GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="93"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">
+                Projets <span class="gradient-text">Récents</span>
+            </h2>
+            <p class="section-subtitle reveal-on-scroll">
+                Quelques réalisations qui illustrent mon expertise Code × IA
+            </p>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card glass-effect reveal-on-scroll">
+                    <div class="portfolio-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Plateforme E-commerce + Chatbot IA</h3>
+                        <p>
+                            Site e-commerce moderne avec chatbot GPT intégré pour assistance client
+                            et recommandations de produits personnalisées.
+                        </p>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">ChatGPT API</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                        <div class="portfolio-result">
+                            <i class="fas fa-chart-line"></i>
+                            <strong>Résultat :</strong> +40% de conversions en 2 mois
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card glass-effect reveal-on-scroll delay-1">
+                    <div class="portfolio-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Site Vitrine High-Ticket pour Coach Business</h3>
+                        <p>
+                            Landing page premium avec design dark mode, animations fluides
+                            et copywriting optimisé pour la conversion.
+                        </p>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">Dark Mode UI</span>
+                            <span class="tech-badge">SEO Premium</span>
+                            <span class="tech-badge">Animations</span>
+                        </div>
+                        <div class="portfolio-result">
+                            <i class="fas fa-chart-line"></i>
+                            <strong>Résultat :</strong> 3× plus de prises de rendez-vous
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card glass-effect reveal-on-scroll delay-2">
+                    <div class="portfolio-image">
+                        <div class="project-overlay">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Formation Prompt Engineering</h3>
+                        <p>
+                            Programme de formation complet sur le Prompt Engineering avec modules vidéo,
+                            exercices pratiques et communauté d'apprenants.
+                        </p>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">Vidéos HD</span>
+                            <span class="tech-badge">Plateforme LMS</span>
+                            <span class="tech-badge">Communauté</span>
+                            <span class="tech-badge">Certificats</span>
+                        </div>
+                        <div class="portfolio-result">
+                            <i class="fas fa-users"></i>
+                            <strong>Résultat :</strong> 100+ étudiants formés avec succès
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY ME -->
+    <section class="why-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">
+                Pourquoi <span class="gradient-text">Travailler avec Moi ?</span>
+            </h2>
+
+            <div class="why-grid">
+                <!-- USP 1 -->
+                <div class="why-card glass-effect reveal-on-scroll">
+                    <div class="why-number">1</div>
+                    <div class="why-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>HYBRIDATION CODE × IA</h3>
+                    <div class="why-comparison">
+                        <div class="comparison-item negative">
+                            <i class="fas fa-times"></i>
+                            <span>La plupart des devs ne connaissent rien à l'IA</span>
+                        </div>
+                        <div class="comparison-item negative">
+                            <i class="fas fa-times"></i>
+                            <span>La plupart des "experts IA" ne savent pas coder</span>
+                        </div>
+                        <div class="comparison-item positive">
+                            <i class="fas fa-check"></i>
+                            <span><strong>Moi ? Je maîtrise les deux. Et ça change tout.</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USP 2 -->
+                <div class="why-card glass-effect reveal-on-scroll delay-1">
+                    <div class="why-number">2</div>
+                    <div class="why-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>VISION BUSINESS, PAS JUSTE TECHNIQUE</h3>
+                    <p>
+                        Je ne code pas pour coder. Je construis des solutions qui :
+                    </p>
+                    <ul class="why-list">
+                        <li><i class="fas fa-arrow-right"></i> Génèrent des leads</li>
+                        <li><i class="fas fa-arrow-right"></i> Convertissent des prospects</li>
+                        <li><i class="fas fa-arrow-right"></i> Automatisent votre croissance</li>
+                    </ul>
+                    <p class="why-highlight">
+                        <strong>Mon objectif : Votre ROI. Pas juste un "beau site".</strong>
+                    </p>
+                </div>
+
+                <!-- USP 3 -->
+                <div class="why-card glass-effect reveal-on-scroll delay-2">
+                    <div class="why-number">3</div>
+                    <div class="why-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <h3>EXPERTISE LOCALE, STANDARDS INTERNATIONAUX</h3>
+                    <p>
+                        Basé au Bénin 🇧🇯, je comprends les défis africains et francophones.
+                    </p>
+                    <p>
+                        <strong>Mais je livre la qualité internationale.</strong>
+                    </p>
+                    <div class="why-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Prix justes</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-award"></i>
+                            <span>Excellence garantie</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-handshake"></i>
+                            <span>Communication fluide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / CTA FINAL -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-wrapper glass-effect">
+                <h2 class="section-title reveal-on-scroll">
+                    Prêt à transformer votre <span class="gradient-text">présence digitale</span> ?
+                </h2>
+                <p class="contact-subtitle reveal-on-scroll">
+                    Que vous ayez besoin d'un site web moderne, d'un chatbot intelligent,
+                    ou d'une formation IA sur mesure, je suis là pour vous accompagner.
+                </p>
+
+                <div class="contact-grid">
+                    <!-- WhatsApp CTA -->
+                    <div class="contact-whatsapp reveal-on-scroll delay-1">
+                        <h3><i class="fab fa-whatsapp"></i> Contact Direct</h3>
+                        <p>La manière la plus rapide de démarrer votre projet</p>
+                        <a href="https://wa.me/22961343442?text=Bonjour%20Olatoundji%2C%20je%20viens%20de%20votre%20site%20portfolio%20et%20je%20souhaite%20discuter%20d%27un%20projet."
+                            class="btn btn-whatsapp btn-huge" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Discutons sur WhatsApp
+                        </a>
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+229 61 34 34 42</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Basé au Bénin (Cotonou)</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-globe"></i>
+                                <span>Clients acceptés internationalement</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Réponse sous 24h</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper reveal-on-scroll delay-2">
+                        <h3><i class="fas fa-envelope"></i> Ou envoyez-moi un message</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Votre nom</label>
+                                <input type="text" id="name" name="name" required placeholder="Jean Dupont">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Votre email</label>
+                                <input type="email" id="email" name="email" required placeholder="jean@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service souhaité</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Sélectionnez un service</option>
+                                    <option value="site-web">Site Web Intelligent</option>
+                                    <option value="chatbot">Chatbot & Automatisation IA</option>
+                                    <option value="formation">Formation IA</option>
+                                    <option value="autre">Autre / Je ne sais pas encore</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Votre message</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    placeholder="Parlez-moi de votre projet..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-large btn-block">
+                                <i class="fas fa-paper-plane"></i>
+                                Envoyer le message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">OLA.AI</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </div>
+                    <p>Architecte Web de l'ère IA</p>
+                    <p>Code × IA × Formation</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#expertise">Expertise</a></li>
+
+                        <!-- JavaScript -->
+                        <script src="script.js"></script>
+</body>
+
+</html>
